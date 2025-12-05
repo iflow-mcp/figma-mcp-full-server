@@ -1,5 +1,5 @@
 {
-  "name": "figma-mcp-full-server",
+  "name": "@iflow-mcp/figma-mcp-full-server",
   "version": "1.0.0",
   "description": "A Model Context Protocol (MCP) server for Figma API integration with Claude Desktop. Extract images, styles, SVG data, and design elements from Figma files.",
   "main": "build/index.js",

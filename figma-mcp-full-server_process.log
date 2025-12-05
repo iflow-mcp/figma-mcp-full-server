@@ -1,0 +1,8 @@
+[2025-12-05 16:34:00] ✅ 获取项目信息: figma-mcp-full-server
+[2025-12-05 16:34:01] ✅ Fork成功: https://github.com/iflow-mcp/figma-mcp-full-server
+[2025-12-05 16:34:02] ✅ 克隆成功: 项目已克隆到本地
+[2025-12-05 16:34:03] ✅ 阅读代码: Node.js项目，支持stdio协议，有7个MCP工具
+[2025-12-05 16:34:04] ✅ 修改配置文件: package.json已更新为@iflow-mcp/figma-mcp-full-server
+[2025-12-05 16:34:05] ✅ 构建项目: npm install && npm run build 成功
+[2025-12-05 16:34:06] ✅ 本地测试: MCP服务器可以正常调用list_tools，发现7个工具
+[2025-12-05 16:34:07] 🔄 创建并推送iflow分支...
